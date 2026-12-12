@@ -1,6 +1,6 @@
 # NumHand
 
-<badge>Proyecto legado</badge>
+**Estado: proyecto legado**
 
 NumHand es una utilidad de escritorio para enumerar archivos y administrarlos mediante operaciones de renombrado y organización.
 
